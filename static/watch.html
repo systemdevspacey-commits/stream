@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RESTREEM · Ao vivo</title>
+<style>
+body{margin:0;background:#101217;color:#eee;font:16px system-ui;display:flex;min-height:100vh;flex-direction:column;align-items:center;justify-content:center}main{width:100%;max-width:1500px}video{width:100%;max-height:85vh;background:#000;display:block}footer{padding:16px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}p{margin:0;flex:1}button{background:#eee;border:0;border-radius:7px;padding:10px 16px;cursor:pointer;color:#111;font:inherit}
+</style>
+<main>
+<video id="video" controls playsinline autoplay muted></video>
+<footer><p id="status" role="status" aria-live="polite">Conectando ao canal…</p><button id="resume">Retomar ao vivo</button></footer>
+</main>
+<script src="/vendor/hls-1.6.13.min.js"></script>
+<script src="/watch.js"></script>
+</html>

@@ -1,0 +1,28 @@
+[Unit]
+Description=RESTREEM TV streaming panel
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=restreem
+Group=restreem
+WorkingDirectory=/opt/RESTREEM
+EnvironmentFile=/opt/RESTREEM/.env
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/opt/RESTREEM/.venv/bin/python /opt/RESTREEM/server.py
+Environment=PLAYWRIGHT_BROWSERS_PATH=/opt/RESTREEM/browsers
+Restart=always
+RestartSec=5
+TimeoutStopSec=50
+KillMode=control-group
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/RESTREEM/data
+UMask=0077
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target

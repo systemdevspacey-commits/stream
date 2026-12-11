@@ -1,0 +1,17 @@
+.env
+data/
+__pycache__/
+research/
+*.log
+.venv/
+browsers/
+.iptv-source.json
+.source-list.m3u
+.pending-tv-catalog.json
+.probe-hls.json
+.stb-response
+
+.migration-plan.json
+.migration-backups/
+
+.pending-public-tv.json
